@@ -14,7 +14,7 @@ The project uses a trained regression model and is deployed with a simple web in
 File path (local system):  
 file:///C:/Users/User/Downloads/Banglore%20Home%20Price%20Prediction.html
 
-⚠️ Note: This link works only on your computer. To make it public, you must host it using GitHub Pages.
+⚠️ Note: Copy the link and Paste it on Chrome. This link works only on your computer. To make it public, you must host it using GitHub Pages.
 
 ---
 
